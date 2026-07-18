@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@renovatebot/osv-offline-db": "workspace:*",
-    "adm-zip": "~0.5.16",
+    "adm-zip": "~0.6.0",
     "fs-extra": "^11.3.0",
     "got": "^11.8.6",
     "luxon": "^3.5.0"
